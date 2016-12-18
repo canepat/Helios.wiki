@@ -6,5 +6,7 @@ The communication among SVCs and GWs is guaranteed by the *Multiple Message Bus*
 
 ![Helios Architecture](https://github.com/canepat/Helios/blob/master/docs/architecture.png)
 
+##### Flexibility
+
 ##### Scalability
 As far as the number of external users is concerned, scalability in Helios architecture can be obtained increasing the number of same GW instances running in different machines.
