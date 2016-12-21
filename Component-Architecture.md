@@ -10,7 +10,7 @@ The communication among SVCs and GWs is guaranteed by the *Multiple Message Bus*
 In each architectural choice Helios philosophy is "keep-it-simple", at least as simple as possible, because simple and elegant solutions are the best also for performance.
 
 ## Flexibility
-Thanks to the Aeron library features, it is possible in Helios to support both single-box deployments, where GWs are running colocated with SVCs using shared memory communication and multi-box deployments, where GWs run separated from SVCs using UDP-based communication.
+Thanks to the Aeron library features, it is possible in Helios to support both single-box deployments, where GWs are running colocated with SVCs using shared memory communication and multi-box deployments, where GWs run separated from SVCs using UDP-based communication. Switching from one to the other just requires to change some configuration parameters.
 
 ## Scalability
-As far as the number of external users is concerned, scalability in Helios architecture can be obtained increasing the number of same GW instances running in different machines.
+As far as the number of external users is concerned, scalability in Helios architecture can be obtained by executing GWs and SVCs in dedicated machines and increasing the number of same GW instances running in different machines.
